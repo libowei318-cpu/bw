@@ -1,0 +1,4 @@
+# 全部使用 Python 标准库，无需额外安装
+# 如需扩展（如 BeautifulSoup 解析新闻），可取消注释：
+# beautifulsoup4==4.12.3
+# requests==2.31.0
